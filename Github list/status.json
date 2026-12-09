@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "checked_at": "2026-12-09T15:02:17+03:00",
-  "complete": false,
+  "checked_at": "2026-12-09T16:55:12+03:00",
+  "complete": true,
   "sources": [
     {
       "index": 0,
@@ -411,8 +411,8 @@
     }
   ],
   "candidates": 42215,
-  "checked": 59,
-  "working": 13,
-  "retired": 6644,
+  "checked": 42215,
+  "working": 111,
+  "retired": 6638,
   "interval_hours": 12
 }
