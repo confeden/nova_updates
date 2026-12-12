@@ -1,30 +1,30 @@
 {
   "version": 1,
-  "checked_at": "2026-12-11T16:56:47+03:00",
-  "complete": true,
+  "checked_at": "2026-12-12T03:04:24+03:00",
+  "complete": false,
   "sources": [
     {
       "index": 0,
       "ok": true,
-      "parsed": 241,
+      "parsed": 399,
       "skipped": 0
     },
     {
       "index": 1,
       "ok": true,
-      "parsed": 60,
+      "parsed": 57,
       "skipped": 0
     },
     {
       "index": 2,
       "ok": true,
-      "parsed": 139,
-      "skipped": 1
+      "parsed": 84,
+      "skipped": 0
     },
     {
       "index": 3,
       "ok": true,
-      "parsed": 395,
+      "parsed": 398,
       "skipped": 2
     },
     {
@@ -53,8 +53,8 @@
     {
       "index": 8,
       "ok": true,
-      "parsed": 1087,
-      "skipped": 920
+      "parsed": 1072,
+      "skipped": 815
     },
     {
       "index": 9,
@@ -76,7 +76,7 @@
     {
       "index": 12,
       "ok": true,
-      "parsed": 354,
+      "parsed": 346,
       "skipped": 0
     },
     {
@@ -138,15 +138,13 @@
     },
     {
       "index": 23,
-      "ok": true,
-      "parsed": 819,
-      "skipped": 0
+      "ok": false,
+      "retained": 819
     },
     {
       "index": 24,
-      "ok": true,
-      "parsed": 285,
-      "skipped": 0
+      "ok": false,
+      "retained": 285
     },
     {
       "index": 25,
@@ -192,7 +190,7 @@
     {
       "index": 32,
       "ok": true,
-      "parsed": 637,
+      "parsed": 547,
       "skipped": 0
     },
     {
@@ -226,13 +224,13 @@
     {
       "index": 38,
       "ok": true,
-      "parsed": 29,
+      "parsed": 33,
       "skipped": 0
     },
     {
       "index": 39,
       "ok": true,
-      "parsed": 990,
+      "parsed": 919,
       "skipped": 0
     },
     {
@@ -256,31 +254,30 @@
     {
       "index": 43,
       "ok": true,
-      "parsed": 3159,
-      "skipped": 1
+      "parsed": 776,
+      "skipped": 0
     },
     {
       "index": 44,
-      "ok": true,
-      "parsed": 52,
-      "skipped": 0
+      "ok": false,
+      "retained": 52
     },
     {
       "index": 45,
       "ok": true,
-      "parsed": 153,
-      "skipped": 1
+      "parsed": 224,
+      "skipped": 2
     },
     {
       "index": 46,
       "ok": true,
-      "parsed": 60,
+      "parsed": 55,
       "skipped": 0
     },
     {
       "index": 47,
       "ok": true,
-      "parsed": 20,
+      "parsed": 39,
       "skipped": 0
     },
     {
@@ -304,31 +301,31 @@
     {
       "index": 51,
       "ok": true,
-      "parsed": 5277,
+      "parsed": 5252,
       "skipped": 11
     },
     {
       "index": 52,
       "ok": true,
-      "parsed": 97,
+      "parsed": 77,
       "skipped": 0
     },
     {
       "index": 53,
       "ok": true,
-      "parsed": 276,
+      "parsed": 268,
       "skipped": 0
     },
     {
       "index": 54,
       "ok": true,
-      "parsed": 3296,
-      "skipped": 1
+      "parsed": 204,
+      "skipped": 0
     },
     {
       "index": 55,
       "ok": true,
-      "parsed": 837,
+      "parsed": 833,
       "skipped": 0
     },
     {
@@ -340,31 +337,31 @@
     {
       "index": 57,
       "ok": true,
-      "parsed": 4155,
-      "skipped": 119
+      "parsed": 4111,
+      "skipped": 122
     },
     {
       "index": 58,
       "ok": true,
-      "parsed": 396,
+      "parsed": 312,
       "skipped": 0
     },
     {
       "index": 59,
       "ok": true,
-      "parsed": 230,
-      "skipped": 1
+      "parsed": 266,
+      "skipped": 0
     },
     {
       "index": 60,
       "ok": true,
-      "parsed": 13,
+      "parsed": 17,
       "skipped": 0
     },
     {
       "index": 61,
       "ok": true,
-      "parsed": 392,
+      "parsed": 344,
       "skipped": 0
     },
     {
@@ -401,19 +398,19 @@
     {
       "index": 68,
       "ok": true,
-      "parsed": 3940,
-      "skipped": 98
+      "parsed": 2558,
+      "skipped": 39
     },
     {
       "index": 69,
       "ok": true,
-      "parsed": 2363,
-      "skipped": 19
+      "parsed": 1687,
+      "skipped": 15
     }
   ],
-  "candidates": 41611,
-  "checked": 41611,
-  "working": 38,
-  "retired": 6937,
+  "candidates": 40663,
+  "checked": 38,
+  "working": 26,
+  "retired": 6949,
   "interval_hours": 12
 }
