@@ -20155,19 +20155,19 @@
       "number": 2483,
       "added": "2026nov16",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558766,
       "ms": 2632,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "16dd4aeb8ba13f0c99944c96295948c5051f3478fb46fed24414244d24ba989a": {
       "number": 2484,
       "added": "2026nov16",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558765,
       "ms": 1719,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "096cdb78f90c6bb576be48e7a7dbead1928c5a844d4808b280d493ed0f80f3fd": {
       "number": 2485,
@@ -21235,10 +21235,10 @@
       "number": 2603,
       "added": "2026nov17",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558763,
       "ms": 1406,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "7bde4f8edfdfd15a2b120dece3b61daeb5ad3e3d7ed60c88dd51d994dab55fe2": {
       "number": 2604,
@@ -21388,10 +21388,10 @@
       "number": 2620,
       "added": "2026nov17",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558767,
       "ms": 3321,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "1b85888b71ad44d7e4e468751104d536644a740b7c40d69c5385d05162744230": {
       "number": 2621,
@@ -21407,9 +21407,9 @@
       "added": "2026nov17",
       "protocol": "SOCKS5",
       "active": true,
-      "verified_ts": 1797558765,
+      "verified_ts": 1797595474,
       "ms": 1852,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "580dec7d1d2b63f270a6fbd3ae893ac03c4851f1820dd2b94ca5a03084900086": {
       "number": 2623,
@@ -21460,19 +21460,19 @@
       "number": 2628,
       "added": "2026nov17",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558764,
       "ms": 1541,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "36a30b0835133c9ca880537561ad159027fee7d9b769f49eec362c8e393fd9e3": {
       "number": 2629,
       "added": "2026nov17",
       "protocol": "SOCKS5",
       "active": true,
-      "verified_ts": 1797558764,
+      "verified_ts": 1797595474,
       "ms": 1562,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "8554ba362e2965a2c87beeb23d10d10b30470d8bebf78e512ac6a402bd1dc1ea": {
       "number": 2630,
@@ -22550,18 +22550,18 @@
       "added": "2026nov18",
       "protocol": "SOCKS5",
       "active": true,
-      "verified_ts": 1797558763,
+      "verified_ts": 1797595474,
       "ms": 1492,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "b4b255efce8b242d77613c62fdfc9e8b8c730d41666a54442a4ea1b2a669db7b": {
       "number": 2750,
       "added": "2026nov18",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558764,
       "ms": 1537,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "d03aa5aa59cd36bb83cc3a7836e04a709944e5f627d8e1b2cc7b1ec631625981": {
       "number": 2751,
@@ -23116,10 +23116,10 @@
       "number": 2812,
       "added": "2026nov19",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558761,
       "ms": 543,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "bcda1eba74ba15f785a423344717eecb209f7cff7dbbe9fa616a4cef314fd983": {
       "number": 2813,
@@ -23143,10 +23143,10 @@
       "number": 2815,
       "added": "2026nov19",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558764,
       "ms": 1869,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "26dddb5afcd070bf95a7533e011a2527747201c505042d2e7baa6014501750b4": {
       "number": 2816,
@@ -23161,10 +23161,10 @@
       "number": 2817,
       "added": "2026nov19",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558764,
       "ms": 1702,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "22af5ca10cd02131f1c08f8bb3dca55aec91d4fea89f4701939a25bea2f6b0af": {
       "number": 2818,
@@ -32044,10 +32044,10 @@
       "number": 3804,
       "added": "2026nov30",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558767,
       "ms": 2382,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "e7abf867091b4d32263e24fd0852ec8ea0b304aa911d1720bef5af98c1350460": {
       "number": 3805,
@@ -41512,8 +41512,8 @@
       "added": "2026dec4",
       "protocol": "ANYTLS",
       "active": true,
-      "verified_ts": 1797558765,
-      "checked_ts": 1797558770,
+      "verified_ts": 1797595472,
+      "checked_ts": 1797595478,
       "ms": 3210
     },
     "786a38e1493cb148d725b61129a8b851e946ff2fc840f7daee525595bb0f8a8a": {
@@ -41539,8 +41539,8 @@
       "added": "2026dec4",
       "protocol": "SOCKS5",
       "active": true,
-      "verified_ts": 1797558763,
-      "checked_ts": 1797558770,
+      "verified_ts": 1797595473,
+      "checked_ts": 1797595478,
       "ms": 1826
     },
     "9715826f170ec5099538e07b8faa53d3613cb1e5ea1b4877dee278746c82a0f8": {
@@ -45391,9 +45391,9 @@
       "number": 5335,
       "added": "2026dec4",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558765,
-      "checked_ts": 1797558770,
+      "checked_ts": 1797595478,
       "ms": 1673
     },
     "1803dc2161fc42920e5a79b751634c6b343637148600bb0ee0b9fbe7ae7c6081": {
@@ -46121,9 +46121,9 @@
       "number": 5426,
       "added": "2026dec4",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558765,
-      "checked_ts": 1797558770,
+      "checked_ts": 1797595478,
       "ms": 1680
     },
     "f7cfbfb9b5d49fbbf3b7cdac198be746be9bbe67c94b1c9bdeb7b401e1c624bf": {
@@ -48254,9 +48254,9 @@
       "number": 5684,
       "added": "2026dec4",
       "protocol": "SOCKS5",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558763,
-      "checked_ts": 1797558770,
+      "checked_ts": 1797595478,
       "ms": 1566
     },
     "a510d1ac70746bf3a9e9ba6d73b7908f420bdac8ef9bff2081f8cb8ca4ad44ff": {
@@ -59913,10 +59913,10 @@
       "number": 6984,
       "added": "2026dec12",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558758,
       "ms": 290,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "118837a14ae53ed5f679f552360464c6d4fd98ce00b4100f7615f1f53ea98e3c": {
       "number": 6985,
@@ -61381,9 +61381,9 @@
       "added": "2026dec14",
       "protocol": "SOCKS5",
       "active": true,
-      "verified_ts": 1797558764,
+      "verified_ts": 1797595473,
       "ms": 1435,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "256273ab2faf5fb52470526b29bdb2c2c6e9d50b3b29dc62b86248d362d68783": {
       "number": 7148,
@@ -61408,9 +61408,9 @@
       "added": "2026dec14",
       "protocol": "TROJAN",
       "active": true,
-      "verified_ts": 1797558763,
+      "verified_ts": 1797595473,
       "ms": 1583,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "53795b3c0fa83e0f1c51fedaeb1d4896ebdf1e4f7f74cf28204dc3b6f86f38a6": {
       "number": 7151,
@@ -62209,9 +62209,9 @@
       "added": "2026dec15",
       "protocol": "TROJAN",
       "active": true,
-      "verified_ts": 1797558765,
+      "verified_ts": 1797595474,
       "ms": 2240,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "5f880d0195188ddb9e039aca2b22f3751a4d757a6309e872f12a9a2d5e4244d7": {
       "number": 7240,
@@ -62236,9 +62236,9 @@
       "added": "2026dec15",
       "protocol": "TROJAN",
       "active": true,
-      "verified_ts": 1797558763,
+      "verified_ts": 1797595472,
       "ms": 1553,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "0f9f5c5fd12fabec2606a7be524b48701b37679205ba14540c773a1b46e74161": {
       "number": 7243,
@@ -62415,10 +62415,10 @@
       "number": 7262,
       "added": "2026dec16",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558762,
       "ms": 353,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "feb945b959db9130b7b3f4a8a619bfeb83e46a9e503f891a7844bb4dc37ef19f": {
       "number": 7263,
@@ -62739,10 +62739,10 @@
       "number": 7298,
       "added": "2026dec16",
       "protocol": "ANYTLS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558765,
       "ms": 1507,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "11b15882b741f7dcd8fc56456a18235ac5431592dcd59483f2352ff7f78cfb9c": {
       "number": 7299,
@@ -63180,10 +63180,10 @@
       "number": 7347,
       "added": "2026dec17",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558760,
       "ms": 398,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "9ccdda78ae149c37dc0c9ce929b25fd4c37bfa040dec6bc55a7adb819d149c3e": {
       "number": 7348,
@@ -63325,9 +63325,9 @@
       "added": "2026dec17",
       "protocol": "TROJAN",
       "active": true,
-      "verified_ts": 1797558764,
+      "verified_ts": 1797595475,
       "ms": 2241,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "9ce07e480c7aa36c1ea6006cc3100877e92896ba99b7761363a4688c4c717fcc": {
       "number": 7364,
@@ -63621,10 +63621,10 @@
       "number": 7396,
       "added": "2026dec17",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558760,
       "ms": 922,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "ce6acea55f885a5f0094c16f6ac66f63a67ee0aa03b61f862727ccbb1181b0b6": {
       "number": 7397,
@@ -63693,10 +63693,10 @@
       "number": 7404,
       "added": "2026dec17",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558761,
       "ms": 1509,
-      "checked_ts": 1797558770
+      "checked_ts": 1797595478
     },
     "dee41872c0d7a63bd0e437ffd69f317ae410abedee1efa36339438fcf5058463": {
       "number": 7405,
@@ -63747,289 +63747,325 @@
       "number": 7410,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 268
+      "ms": 268,
+      "checked_ts": 1797595478
     },
     "f2a6586cf1759cdf6dfe291fe9f6cd90e4d810e520ae1082fd869c921bcbbd9b": {
       "number": 7411,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558758,
-      "ms": 323
+      "ms": 323,
+      "checked_ts": 1797595478
     },
     "9caa0f8d929a18eb9a0c33a690c8c03cded8c775ec156046cc95f97b9bba439a": {
       "number": 7412,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558758,
-      "ms": 340
+      "ms": 340,
+      "checked_ts": 1797595478
     },
     "ea9da382421288bda3cd0e8f190089de6206c9325c292e0487328b325329c0db": {
       "number": 7413,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558758,
-      "ms": 400
+      "ms": 400,
+      "checked_ts": 1797595478
     },
     "1c19c67fc805a58cffc0fabfd09e2920b8150c2dccfbba1312e76dd29e2588e5": {
       "number": 7414,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558760,
-      "ms": 410
+      "ms": 410,
+      "checked_ts": 1797595478
     },
     "738a9bbf10788e99c78046876631780e7b4d9453f6f3e8e9b9f7c3d661a43a97": {
       "number": 7415,
       "added": "2026dec18",
       "protocol": "SS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 533
+      "ms": 533,
+      "checked_ts": 1797595478
     },
     "d62dd08b881423e25422ea9ebb09547081bb90a4c54f437eb8ecd760cf8ed825": {
       "number": 7416,
       "added": "2026dec18",
       "protocol": "SS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 559
+      "ms": 559,
+      "checked_ts": 1797595478
     },
     "02cffe25359cdd6cfba7f7d9c378043285b71b5b464118a989ce455da5fd9d45": {
       "number": 7417,
       "added": "2026dec18",
       "protocol": "SS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 566
+      "ms": 566,
+      "checked_ts": 1797595478
     },
     "0cda4f17763054613374c720c8768ceac77cff9ea071c2f42a79816e7f213ca7": {
       "number": 7418,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 621
+      "ms": 621,
+      "checked_ts": 1797595478
     },
     "fb21f2b878c81036e37614dd447a893f74dcec369546018870c7a59feb3d245c": {
       "number": 7419,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558764,
-      "ms": 625
+      "ms": 625,
+      "checked_ts": 1797595478
     },
     "d8a1edf822415da335ce0b46c064a9cac70caa19c15812e0ed2a74c024ab4313": {
       "number": 7420,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 633
+      "ms": 633,
+      "checked_ts": 1797595478
     },
     "ba9791403eafd5f73ef48839c6435860f76cae602cdcaaaa5aca947c848914eb": {
       "number": 7421,
       "added": "2026dec18",
       "protocol": "SS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 634
+      "ms": 634,
+      "checked_ts": 1797595478
     },
     "e3837ef1d9361801d69dd97657fd0ef236e87a80f8f2e61895ae24075e279e39": {
       "number": 7422,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558760,
-      "ms": 660
+      "ms": 660,
+      "checked_ts": 1797595478
     },
     "65323c2036ae5940b288adb344a29310aacf64ade2b1247c9aa66e8e92a94018": {
       "number": 7423,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 718
+      "ms": 718,
+      "checked_ts": 1797595478
     },
     "c8cd47a549aafd9140f09879a25f70e23a11cdc0c78403e191768dec7d58e6b6": {
       "number": 7424,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 726
+      "ms": 726,
+      "checked_ts": 1797595478
     },
     "675e462dc55c989a0e5a1b025a2d7235898dd8ef4c28943ee2005623b8144cf7": {
       "number": 7425,
       "added": "2026dec18",
       "protocol": "VLESS",
       "active": true,
-      "verified_ts": 1797558759,
-      "ms": 734
+      "verified_ts": 1797595470,
+      "ms": 734,
+      "checked_ts": 1797595478
     },
     "aa3620e10fc039e7c3bdf83c91e922e57e8dad1bd568e45590e9e56a7d1e989e": {
       "number": 7426,
       "added": "2026dec18",
       "protocol": "VLESS",
       "active": true,
-      "verified_ts": 1797558760,
-      "ms": 740
+      "verified_ts": 1797595470,
+      "ms": 740,
+      "checked_ts": 1797595478
     },
     "0b7ed33c8266942dc7e1e6acbc62ef688650d21ddc0a5b421a9122d05e7832d2": {
       "number": 7427,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 741
+      "ms": 741,
+      "checked_ts": 1797595478
     },
     "306ea4f574298cef1af665dc01ac6f60ced5848f5e6c838ddc0bd20d5fa99ed4": {
       "number": 7428,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 741
+      "ms": 741,
+      "checked_ts": 1797595478
     },
     "47c5da816a95a38df1c8991b37096a8359c1bf25b81163ed87fc424bb58c28f0": {
       "number": 7429,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 744
+      "ms": 744,
+      "checked_ts": 1797595478
     },
     "53f2304f5068fc40eef1390c9743c15540b7210d4859e6b737cee7036d89132e": {
       "number": 7430,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558760,
-      "ms": 747
+      "ms": 747,
+      "checked_ts": 1797595478
     },
     "a2652e6d34618da40b99a6f01ba29c647b6983cc709ebe4ceee60bfa1ae553d2": {
       "number": 7431,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 755
+      "ms": 755,
+      "checked_ts": 1797595478
     },
     "76e46eefd7a0cc77a8c3cedf389634b84d62aa25dc329693485e3e6031842ce9": {
       "number": 7432,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 758
+      "ms": 758,
+      "checked_ts": 1797595478
     },
     "ab7774d1591a617b0e01bd30aa321af1d10266268b044ef5763f5a78284b0878": {
       "number": 7433,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 760
+      "ms": 760,
+      "checked_ts": 1797595478
     },
     "7e2d6652d605ef22864e15aa1c40b654a63365afd5adae2e7cdfb1376ac964ee": {
       "number": 7434,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558760,
-      "ms": 826
+      "ms": 826,
+      "checked_ts": 1797595478
     },
     "2dd303185ad9878cd32ca7c7695f6d0b692a798589561703254356666d4970ae": {
       "number": 7435,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558759,
-      "ms": 827
+      "ms": 827,
+      "checked_ts": 1797595478
     },
     "3c654be72016aeb63e2ca3e92214cf854fa06ee95936627162ffe7bf732710ce": {
       "number": 7436,
       "added": "2026dec18",
       "protocol": "SS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558762,
-      "ms": 834
+      "ms": 834,
+      "checked_ts": 1797595478
     },
     "08e9cb56e99ca6f6a94f724cf967f547386e8cf48d707b0c2c12973e4b125487": {
       "number": 7437,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558760,
-      "ms": 843
+      "ms": 843,
+      "checked_ts": 1797595478
     },
     "cda9d8f644ec5bab8be370a6588c6cf922c6033394e66317614638b70f196716": {
       "number": 7438,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558760,
-      "ms": 853
+      "ms": 853,
+      "checked_ts": 1797595478
     },
     "7c3f96ca10cd220954516fcb278bb2c6afb92cc01b639633879a7ca389761456": {
       "number": 7439,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558760,
-      "ms": 956
+      "ms": 956,
+      "checked_ts": 1797595478
     },
     "a85d82535a588dc120c67a2af9b0ad3c2e419e97bb4b98766a251bc30a71e35d": {
       "number": 7440,
       "added": "2026dec18",
       "protocol": "SS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558761,
-      "ms": 962
+      "ms": 962,
+      "checked_ts": 1797595478
     },
     "fc56f369b3f2dbc57f2a753980d4281ea0adeb202611cad1c659b11f990aef01": {
       "number": 7441,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558761,
-      "ms": 1274
+      "ms": 1274,
+      "checked_ts": 1797595478
     },
     "4a2de33c46805b6fd8be266f53329b9d61f1b0e12fc68e01f990cc875418089e": {
       "number": 7442,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558760,
-      "ms": 1285
+      "ms": 1285,
+      "checked_ts": 1797595478
     },
     "9e52ca0cb7a86f3da4c5da05991c55637bebdd952027eadef07f9813b78bcef9": {
       "number": 7443,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558761,
-      "ms": 1430
+      "ms": 1430,
+      "checked_ts": 1797595478
     },
     "693ad11bb6bc7b2e538a108d965da88fa5c9e5e3463e8eae4e17622405d78a7a": {
       "number": 7444,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558761,
-      "ms": 1565
+      "ms": 1565,
+      "checked_ts": 1797595478
     },
     "0b07d615f067638ba1ffc811f905fbcade76df1414aeda387275533ca5e3fa48": {
       "number": 7445,
       "added": "2026dec18",
       "protocol": "VLESS",
-      "active": true,
+      "active": false,
       "verified_ts": 1797558763,
-      "ms": 5081
+      "ms": 5081,
+      "checked_ts": 1797595478
     }
   }
 }
