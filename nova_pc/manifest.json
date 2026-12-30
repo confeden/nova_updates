@@ -21,8 +21,8 @@
       "size": 432
     },
     "list/main.txt": {
-      "sha256": "938e87428b0ea6dc7b6416b51a70f861c95e0325043475999461767079fc1410",
-      "size": 5004
+      "sha256": "71068fa0a9067a0e898a6795f6897a163dbdaf3238a321db59822944c7aa82c5",
+      "size": 5018
     },
     "list/opera_bootstrap_domains.txt": {
       "sha256": "975fa20501d5472b848384b9ea7f4ea8565ce7a1e5791a36e76b9a4dbe0860d8",
@@ -49,7 +49,7 @@
       "size": 335
     }
   },
-  "generated": 1794825253,
+  "generated": 1798636268,
   "schema": 1,
-  "version": "1.46.2"
+  "version": "1.47.1"
 }
